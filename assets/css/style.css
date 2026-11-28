@@ -1,0 +1,58 @@
+:root {
+  --bg: #fdfcf9;
+  --text: #222;
+  --muted: #6b6b6b;
+  --accent: #b4532a;
+  --rule: #e6e2da;
+  --code-bg: #f3f0ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16161a;
+    --text: #e6e4df;
+    --muted: #9a978f;
+    --accent: #e38b5f;
+    --rule: #2c2b30;
+    --code-bg: #222127;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 2rem 1.25rem 4rem;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.7 Georgia, "Iowan Old Style", "Times New Roman", serif;
+}
+a { color: var(--accent); }
+.site-header {
+  display: flex; flex-wrap: wrap; gap: .75rem;
+  justify-content: space-between; align-items: baseline;
+  padding-bottom: 1rem; margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--rule);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.site-title { font-weight: 700; font-size: 1.25rem; color: var(--text); text-decoration: none; }
+nav a { margin-left: 1rem; color: var(--muted); text-decoration: none; font-size: .95rem; }
+nav a:hover { color: var(--accent); }
+.intro { color: var(--muted); font-style: italic; margin-bottom: 2rem; }
+.post-list { list-style: none; padding: 0; }
+.post-list li { margin-bottom: 1.75rem; }
+.post-list time, .post time {
+  display: block; color: var(--muted);
+  font: .85rem system-ui, -apple-system, sans-serif;
+}
+.post-list a { font-size: 1.3rem; text-decoration: none; }
+.post-list p { margin: .25rem 0 0; color: var(--muted); }
+.post h1 { line-height: 1.2; margin-bottom: .25rem; }
+.post header { margin-bottom: 2rem; }
+blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--accent); color: var(--muted); }
+code { background: var(--code-bg); padding: .1em .35em; border-radius: 4px; font-size: .9em; }
+pre { background: var(--code-bg); padding: 1rem; border-radius: 6px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+.back { margin-top: 3rem; font-family: system-ui, sans-serif; }
+.site-footer {
+  margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--rule);
+  color: var(--muted); font: .85rem system-ui, sans-serif;
+}

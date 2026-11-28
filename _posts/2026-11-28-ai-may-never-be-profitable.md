@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Good Technology, Bad Business: Why AI May Never Pay for Itself"
-date: 2026-11-28 18:00:00 +0000
+date: 2026-11-28 00:01:00 +0000
 ---
 
 AI is one of the most impressive technologies of our time. It writes, codes, translates, summarises and reasons in ways that seemed like science fiction only a few years ago. But being impressive and being profitable are two very different things, and I'm starting to believe AI may always be the first and never the second.
